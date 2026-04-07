@@ -1,0 +1,9 @@
+import { buildApp } from './app.js'
+import { env } from './config.js'
+
+const start = async () => {
+  const app = await buildApp()
+  await app.listen({ port: env.port, host: env.host })
+}
+
+start()

@@ -1,0 +1,74 @@
+{
+  "pageList": {
+    "goodsId": "2735853227644928",
+    "skuId": "101303110001",
+    "goodsName": "FAG-30311-XL",
+    "fields": {
+      "salePrice": 0,
+      "activePrice": 0,
+      "stockQuantity": 0
+    },
+    "gotPrice": false
+  },
+  "listData": {
+    "count": 5,
+    "gotPrice": false,
+    "items": [
+      {
+        "goodsId": "2735853227644928",
+        "goodsName": "FAG-30311-XL",
+        "fields": {
+          "salePrice": 0,
+          "activePrice": 0,
+          "stockQuantity": 0
+        }
+      },
+      {
+        "goodsId": "2236686502527500294",
+        "goodsName": "FAG-T7FC050-XL",
+        "fields": {
+          "salePrice": 0,
+          "activePrice": 0,
+          "stockQuantity": 0
+        }
+      },
+      {
+        "goodsId": "2735857196701696",
+        "goodsName": "FAG-NU203-E-XL-TVP2",
+        "fields": {
+          "salePrice": 0,
+          "activePrice": 0,
+          "stockQuantity": 0
+        }
+      },
+      {
+        "goodsId": "2735855224281088",
+        "goodsName": "FAG-6311-C",
+        "fields": {
+          "salePrice": 0,
+          "activePrice": 0,
+          "stockQuantity": 0
+        }
+      },
+      {
+        "goodsId": "1965722702359560197",
+        "goodsName": "INA-81104-TV",
+        "fields": {
+          "salePrice": 0,
+          "activePrice": 0,
+          "stockQuantity": 0
+        }
+      }
+    ]
+  },
+  "detail": {
+    "goodsId": "2735853227644928",
+    "goodsName": "FAG-30311-XL",
+    "fields": {
+      "salePrice": 0,
+      "activePrice": 0,
+      "stockQuantity": 0
+    },
+    "gotPrice": false
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "server": {
+    "port": 3000,
+    "host": "0.0.0.0"
+  },
+  "database": {
+    "host": "127.0.0.1",
+    "port": 3306,
+    "name": "sclseco.com",
+    "user": "sclseco.com",
+    "password": "AyTDaptRjH3GpetH"
+  },
+  "jwt": {
+    "secret": "please-change-this",
+    "expiresIn": "7d"
+  },
+  "admin": {
+    "username": "admin",
+    "password": "admin123"
+  },
+  "upload": {
+    "dir": "uploads"
+  }
+}
